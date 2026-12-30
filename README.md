@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Daniel Efraín Ruiz Pérez
 
-<!--
-**Danerp225/Danerp225** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer** · B.S. in Computer Systems Engineering (ITTepic, Dec 2026)  
+**Based in:** Monterrey, Nuevo León, Mexico · Open to Guadalajara & Remote MX / LATAM
 
-Here are some ideas to get you started:
+I build reliable full-stack SaaS products, payment & API integrations, multi-tenant PostgreSQL architectures, and AI-enabled backend workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **LinkedIn:** [linkedin.com/in/ruiz-daniel-e](https://www.linkedin.com/in/ruiz-daniel-e)
+- **Email:** daniel.e.ruiz.mx@gmail.com
+- **Languages:** Spanish (Native) · English (B2+ Upper-Intermediate) · French (A2+)
+
+---
+
+### What I've Built in Production
+
+**Software Engineering Intern — Clever Cloud** *(May 2026 – Dec 2026)*
+- **Payments, APIs & Webhooks:** End-to-end **PayCode** payment gateway integration (REST API client with token caching/refresh, bounded exponential backoff, idempotency keys, origin-validated webhooks, pull-based status recovery, CSV cutoff reporting) passing certification with zero duplicate charges.
+- **Security & Databases:** Refactored multi-tenant **PostgreSQL RLS/RBAC** policies, idempotent SQL migrations, **CFDI 4.0** invoicing fixes, and signed URLs — verified via internal attack testing.
+- **Serverless, AI & Reliability:** Stabilized **Deno/TypeScript Edge Functions** integrated with the **OpenAI API** (JSON parsing fixes, zero-trust auth), migrated `pg_cron`/`pg_net` jobs to **Vault** secrets with zero downtime, and supported **Cloudflare R2/Stream** storage migration with cutover/rollback runbooks.
+- **Frontend, Mobile & QA:** Tenant-scoped **React/TypeScript** WebSocket/Realtime hooks, **Capacitor** mobile navigation, **Vitest** unit/contract suites, and sandbox E2E scripts.
+
+**Web Developer — SICNAY** *(Jun 2025 – Aug 2025)*
+- Replaced manual Excel spreadsheets and paper logs with real-time tracking for **30+ heavy machinery units** using PHP, relational SQL schemas, and REST APIs.
+
+---
+
+### Featured Projects
+
+- **CloudFit** *(Flutter · Dart · Supabase · PostgreSQL)* — 12-screen cross-platform mobile & web fitness coaching app with versioned SQL migrations.
+- **Marakame Clinical** *(PHP · Laravel · SQL · Scrum)* — 6-module medical management platform delivered in weekly Scrum sprints with a 5-member team.
+
+---
+
+### Tech Stack
+
+- **Languages:** TypeScript, JavaScript, Python, Java, PHP, Dart, SQL
+- **Frontend & Mobile:** React, Flutter, Capacitor, HTML5, CSS3, Tailwind CSS
+- **Backend & APIs:** Deno (Edge Functions), REST APIs, Webhooks, WebSockets/Realtime, Laravel, OpenAI API, OAuth
+- **Databases & Cloud:** PostgreSQL, Supabase, RLS/RBAC, `pg_cron`, Vault, NoSQL, Cloudflare R2/Stream, S3/CORS, Docker, Linux
+- **Testing & Tools:** Vitest, E2E Testing, Git, GitHub, Postman, Scrum · *Coursework: 4 Cisco CCNA-aligned networking courses*
