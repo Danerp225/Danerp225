@@ -26,6 +26,7 @@ I build reliable full-stack SaaS products, payment & API integrations, multi-ten
 
 ### Featured Projects
 
+- **[resilient-payments-client](https://github.com/Danerp225/resilient-payments-client)** *(TypeScript · Vitest · GitHub Actions CI)* — Zero-dependency payment gateway reference client with OAuth single-flight token caching, bounded exponential backoff, deterministic SHA-256 idempotency keys, HMAC-SHA256 timing-safe webhook verification, pull-based status recovery, and CSV ledger reconciliation (17/17 tests passing).
 - **CloudFit** *(Flutter · Dart · Supabase · PostgreSQL)* — 12-screen cross-platform mobile & web fitness coaching app with versioned SQL migrations.
 - **Marakame Clinical** *(PHP · Laravel · SQL · Scrum)* — 6-module medical management platform delivered in weekly Scrum sprints with a 5-member team.
 
